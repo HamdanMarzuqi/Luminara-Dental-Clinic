@@ -337,7 +337,7 @@ export const treatments = {
 export const doctors = {
   id: [
     {
-      name: "drg. Zasha",
+      name: "drg. Zasha Zulvi M",
       role: "Dentist",
       spec: "Behel Gigi, Alignment & Orthodontic Makeover",
       image: "/doctors/drg_1.jpg",
@@ -347,7 +347,7 @@ export const doctors = {
       ]
     },
     {
-      name: "drg. ",
+      name: "drg. Eky Purbaningtyas",
       role: "Dentist",
       spec: "Ramah Anak, ABK & ADHD Friendly",
       image: "/doctors/drg_2.jpg",
@@ -367,7 +367,7 @@ export const doctors = {
       ]
     },
     {
-      name: "drg. Anindita",
+      name: "drg. Hanindita Kusumaningtyas",
       role: "Dentist",
       spec: "Pembersihan Karang, Scaling & Tambal Gigi",
       image: "/doctors/drg_4.jpg",
@@ -377,7 +377,7 @@ export const doctors = {
       ]
     },
     {
-      name: "drg. ",
+      name: "drg. Navyta Putri Dharma Erdinaningrum",
       role: "Dentist",
       spec: "Pembersihan Karang, Scaling & Tambal Gigi",
       image: "/doctors/drg_5.jpg",
@@ -387,7 +387,7 @@ export const doctors = {
       ]
     },
     {
-      name: "drg. ",
+      name: "drg. Astri Candra, MM",
       role: "Dentist",
       spec: "Pembersihan Karang, Scaling & Tambal Gigi",
       image: "/doctors/drg_6.jpg",
@@ -397,7 +397,7 @@ export const doctors = {
       ]
     },
     {
-      name: "drg. ",
+      name: "drg. Afifah Rufaida",
       role: "Dentist",
       spec: "Pembersihan Karang, Scaling & Tambal Gigi",
       image: "/doctors/drg_7.jpg",
@@ -407,7 +407,7 @@ export const doctors = {
       ]
     },
     {
-      name: "drg. ",
+      name: "drg. Raja Ririn Sofia A., MM",
       role: "Dentist",
       spec: "Pembersihan Karang, Scaling & Tambal Gigi",
       image: "/doctors/drg_8.jpg",
